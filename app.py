@@ -12,4 +12,4 @@ fin_lista = st.number_input("Ingrese el valor final del rango de su lista", valu
 lista = list(range(inicio_lista, fin_lista))
 st.write(lista)
 
-st.sidebar.selectbox("Seleccione un módulo","Listas","Arreglos","Funciones","POO")
+st.sidebar.selectbox("Seleccione un módulo",["Listas","Arreglos","Funciones","POO"])
