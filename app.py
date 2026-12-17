@@ -7,9 +7,12 @@ st.sidebar.title("Parámetros")
 st.write("Elaborado por: Luis Bringas")
 st.image("Python_logo.png", width= 300)
 
-inicio_lista = st.number_input("Ingrese el valor inicial del rango de su lista", value = 0)
-fin_lista = st.number_input("Ingrese el valor final del rango de su lista", value = 10)
-lista = list(range(inicio_lista, fin_lista))
-st.write(lista)
+modulo = st.sidebar.selectbox("Seleccione un módulo",["Listas","Arreglos","Funciones","POO"])
 
-st.sidebar.selectbox("Seleccione un módulo",["Listas","Arreglos","Funciones","POO"])
+if modulo == "Listas":
+
+  inicio_lista = st.number_input("Ingrese el valor inicial del rango de su lista", value = 0)
+  fin_lista = st.number_input("Ingrese el valor final del rango de su lista", value = 10)
+  lista = list(range(inicio_lista, fin_lista))
+  st.write(lista)
+
